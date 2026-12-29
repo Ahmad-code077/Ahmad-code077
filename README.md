@@ -16,8 +16,8 @@ Building products that people love to use
 
 ## Tech Stack
 
-#### Backend
-GoLang, Node.js, NestJS, Express.js, Python, GraphQL, REST API, Microservices, WebSockets, JWT, CORS, TypeScript, NextAuth.js, Stripe, FastAPI, Echo, SQLAlchemy, Alembic, Pydantic, OAuth 2.0, OpenID Connect, Webhooks, Background Workers, Event-Driven Architecture, System Design, Distributed Systems
+### Backend
+GoLang, Node.js, NestJS, Express.js, Python, GraphQL, REST API, Microservices, WebSockets, JWT, CORS, TypeScript, NextAuth.js, Stripe, FastAPI, Echo, SQLAlchemy, Alembic, Pydantic, Webhooks, Background Workers, Event-Driven Architecture, System Design, Distributed Systems
 
 <table>
   <tr>
@@ -40,14 +40,12 @@ GoLang, Node.js, NestJS, Express.js, Python, GraphQL, REST API, Microservices, W
     <td align="center"><a href="https://next-auth.js.org/" target="_blank" rel="noreferrer"><img src="https://next-auth.js.org/img/logo/logo-sm.png" alt="nextauth" width="40" height="40"/><br/>NextAuth.js</a></td>
     <td align="center"><a href="https://stripe.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/stripe/stripe-icon.svg" alt="stripe" width="40" height="40"/><br/>Stripe</a></td>
     <td align="center"><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://fastapi.tiangolo.com/img/favicon.png" alt="fastapi" width="40" height="40"/><br/>FastAPI</a></td>
-  </tr>
-  <tr>
     <td align="center"><a href="https://www.sqlalchemy.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlalchemy/sqlalchemy-original.svg" alt="sqlalchemy" width="40" height="40"/><br/>SQLAlchemy</a></td>
     <td align="center"><a href="https://docs.pydantic.dev" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/pydantic" alt="pydantic" width="40" height="40"/><br/>Pydantic</a></td>
   </tr>
 </table>
 
-#### Databases & ORMs
+### Databases & ORMs
 MongoDB, PostgreSQL, MySQL, Redis, Memcached, Cassandra, Firebase, Elasticsearch, Prisma, TypeORM, Supabase, Aurora PostgreSQL, ElastiCache, Snowflake, Redshift, Oracle, Mongoose
 
 <table>
@@ -65,15 +63,16 @@ MongoDB, PostgreSQL, MySQL, Redis, Memcached, Cassandra, Firebase, Elasticsearch
     <td align="center"><a href="https://www.prisma.io/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/prisma-3.svg" alt="prisma" width="40" height="40"/><br/>Prisma</a></td>
     <td align="center"><a href="https://typeorm.io/" target="_blank" rel="noreferrer"><img src="https://typeorm.io/img/favicon.ico" alt="typeorm" width="40" height="40"/><br/>TypeORM</a></td>
     <td align="center"><a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg" alt="supabase" width="40" height="40"/><br/>Supabase</a></td>
+    <td align="center"><a href="https://www.snowflake.com" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/snowflake" alt="snowflake" width="40" height="40"/><br/>Snowflake</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://www.snowflake.com" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/snowflake" alt="snowflake" width="40" height="40"/><br/>Snowflake</a></td>
     <td align="center"><a href="https://www.oracle.com/database/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/><br/>Oracle</a></td>
     <td align="center"><a href="https://mongoosejs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongoose/mongoose-original.svg" alt="mongoose" width="40" height="40"/><br/>Mongoose</a></td>
+    <td align="center"><a href="https://aws.amazon.com/redshift/" target="_blank" rel="noreferrer"><img src="https://icon.icepanel.io/AWS/svg/Analytics/Redshift.svg" alt="redshift" width="40" height="40"/><br/>Redshift</a></td>
   </tr>
 </table>
 
-#### Cloud & DevOps
+### Cloud & DevOps
 AWS (EC2, S3, EKS, ECS, ECR, RDS, IAM, KMS, Secrets Manager, Cognito, CloudWatch), Google Cloud Platform (GCP), Docker, Kubernetes, Jenkins, Prometheus, Grafana, Nginx, Vercel, CI/CD (GitHub Actions), Terraform, Helm, Argo CD, GitOps, Vault, External Secrets Operator, GitLab CI/CD, Docker Compose, Cloudflare, Hetzner Cloud, OpenTelemetry, Datadog
 
 <table>
@@ -90,23 +89,23 @@ AWS (EC2, S3, EKS, ECS, ECR, RDS, IAM, KMS, Secrets Manager, Cognito, CloudWatch
     <td align="center"><a href="https://www.nginx.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/><br/>Nginx</a></td>
     <td align="center"><a href="https://vercel.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/vercel/vercel-icon.svg" alt="vercel" width="40" height="40"/><br/>Vercel</a></td>
     <td align="center"><a href="#" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="ci-cd" width="40" height="40"/><br/>GitHub Actions</a></td>
-  </tr>
-  <tr>
     <td align="center"><a href="https://www.terraform.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="40" height="40"/><br/>Terraform</a></td>
     <td align="center"><a href="https://helm.sh" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/helm/helm-original.svg" alt="helm" width="40" height="40"/><br/>Helm</a></td>
-    <td align="center"><a href="https://argo-cd.readthedocs.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/argocd/argocd-original.svg" alt="argocd" width="40" height="40"/><br/>Argo CD</a></td>
-    <td align="center"><a href="https://www.vaultproject.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vault/vault-original.svg" alt="vault" width="40" height="40"/><br/>Vault</a></td>
-    <td align="center"><a href="https://docs.gitlab.com/ee/ci/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="gitlab" width="40" height="40"/><br/>GitLab CI</a></td>
-    <td align="center"><a href="https://www.cloudflare.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="cloudflare" width="40" height="40"/><br/>Cloudflare</a></td>
   </tr>
   <tr>
+    <td align="center"><a href="https://argo-cd.readthedocs.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/argocd/argocd-original.svg" alt="argocd" width="40" height="40"/><br/>Argo CD</a></td>
+    <td align="center"><a href="https://www.vaultproject.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vault/vault-original.svg" alt="vault" width="40" height="40"/><br/>Vault</a></td>
+    <td align="center"><a href="https://docs.gitlab.com/ee/ci/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="gitlab" width="40" height="40"/><br/>GitLab CI/CD</a></td>
+    <td align="center"><a href="https://www.cloudflare.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="cloudflare" width="40" height="40"/><br/>Cloudflare</a></td>
     <td align="center"><a href="https://www.hetzner.com/cloud" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/hetzner" alt="hetzner" width="40" height="40"/><br/>Hetzner</a></td>
     <td align="center"><a href="https://opentelemetry.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opentelemetry/opentelemetry-original.svg" alt="opentelemetry" width="40" height="40"/><br/>OpenTelemetry</a></td>
+  </tr>
+  <tr>
     <td align="center"><a href="https://www.datadoghq.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/datadog/datadog-original.svg" alt="datadog" width="40" height="40"/><br/>Datadog</a></td>
   </tr>
 </table>
 
-#### Frontend
+### Frontend
 React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS, Bootstrap, HTML5, CSS3, Chart.js, React Native, Babel, Webpack, Ant Design, Shadcn UI, React Router, React Hook Form, Zod, React Query, RTK Query, Axios
 
 <table>
@@ -139,7 +138,7 @@ React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS, Bootstrap, HTML5, C
   </tr>
 </table>
 
-#### Real-Time, Messaging & Workflows
+### Real-Time, Messaging & Workflows
 Apache Kafka, RabbitMQ, Socket.io, Pusher, AWS SQS, Pub/Sub, Temporal Cloud
 
 <table>
@@ -148,13 +147,11 @@ Apache Kafka, RabbitMQ, Socket.io, Pusher, AWS SQS, Pub/Sub, Temporal Cloud
     <td align="center"><a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/><br/>RabbitMQ</a></td>
     <td align="center"><a href="https://socket.io/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/socketio/socketio-icon.svg" alt="socketio" width="40" height="40"/><br/>Socket.io</a></td>
     <td align="center"><a href="https://pusher.com/" target="_blank" rel="noreferrer"><img src="https://dashboard.pusher.com/favicon.ico" alt="pusher" width="40" height="40"/><br/>Pusher</a></td>
-  </tr>
-  <tr>
     <td align="center"><a href="https://temporal.io" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/temporal/888888" alt="temporal" width="40" height="40"/><br/>Temporal</a></td>
   </tr>
 </table>
 
-#### AI, LLMs & Automation
+### AI, LLMs & Automation
 AI Agents, RAG Pipelines, Vector Search, Vector Databases, LangChain, LangGraph, LangSmith, OpenAI APIs, MCP, Prompt Engineering, Local LLMs, n8n, make.com, AI SDK, Zapier
 
 <table>
@@ -163,16 +160,16 @@ AI Agents, RAG Pipelines, Vector Search, Vector Databases, LangChain, LangGraph,
     <td align="center"><a href="https://www.make.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/make" alt="make.com" width="40" height="40"/><br/>Make.com</a></td>
     <td align="center"><a href="https://sdk.vercel.ai/" target="_blank" rel="noreferrer"><img src="https://vercel.com/favicon.ico" alt="ai-sdk" width="40" height="40"/><br/>AI SDK</a></td>
     <td align="center"><a href="https://zapier.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/><br/>Zapier</a></td>
-  </tr>
-  <tr>
     <td align="center"><a href="https://www.langchain.com" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/langchain/888888" alt="langchain" width="40" height="40"/><br/>LangChain</a></td>
     <td align="center"><a href="https://www.langchain.com/langgraph" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/langgraph/888888" alt="langgraph" width="40" height="40"/><br/>LangGraph</a></td>
+  </tr>
+  <tr>
     <td align="center"><a href="https://modelcontextprotocol.io" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/modelcontextprotocol/888888" alt="mcp" width="40" height="40"/><br/>MCP</a></td>
     <td align="center"><a href="https://ollama.com" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ollama/888888" alt="ollama" width="40" height="40"/><br/>Local LLMs</a></td>
   </tr>
 </table>
 
-#### Data Engineering
+### Data Engineering
 ETL/ELT Pipelines, pandas, NumPy, PyArrow, Parquet, boto3, S3, Data Modeling
 
 <table>
@@ -183,7 +180,7 @@ ETL/ELT Pipelines, pandas, NumPy, PyArrow, Parquet, boto3, S3, Data Modeling
   </tr>
 </table>
 
-#### Development Tools & Testing
+### Development Tools & Testing
 Git, GitHub, Linux, Bash, Jest, E2E Testing, Postman, VS Code
 
 <table>
@@ -201,19 +198,21 @@ Git, GitHub, Linux, Bash, Jest, E2E Testing, Postman, VS Code
   </tr>
 </table>
 
-#### Authentication & Authorization
-Clerk, OAuth, NextAuth.js, JWT
+### Authentication & Authorization
+OAuth 2.0, OpenID Connect, SSO, JWT, Sessions, RBAC, API Security, Clerk, NextAuth.js, AWS Cognito
 
 <table>
   <tr>
     <td align="center"><a href="https://clerk.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/-6C47FF?style=for-the-badge&logo=clerk&logoColor=white" alt="clerk" width="40" height="40"/><br/>Clerk</a></td>
-    <td align="center"><a href="https://oauth.net/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/-3C3C3D?style=for-the-badge&logo=auth0&logoColor=white" alt="oauth" width="40" height="40"/><br/>OAuth</a></td>
+    <td align="center"><a href="https://oauth.net/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/-3C3C3D?style=for-the-badge&logo=auth0&logoColor=white" alt="oauth" width="40" height="40"/><br/>OAuth 2.0</a></td>
     <td align="center"><a href="https://next-auth.js.org/" target="_blank" rel="noreferrer"><img src="https://next-auth.js.org/img/logo/logo-sm.png" alt="nextauth" width="40" height="40"/><br/>NextAuth.js</a></td>
     <td align="center"><a href="#" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/-JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="jwt" width="40" height="40"/><br/>JWT</a></td>
+    <td align="center"><a href="https://openid.net/developers/how-connect-works/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/openid/888888" alt="openid" width="40" height="40"/><br/>OpenID Connect</a></td>
+    <td align="center"><a href="https://aws.amazon.com/cognito/" target="_blank" rel="noreferrer"><img src="https://icon.icepanel.io/AWS/svg/Security-Identity-Compliance/Cognito.svg" alt="cognito" width="40" height="40"/><br/>Cognito</a></td>
   </tr>
 </table>
 
-#### Problem Solving
+### Problem Solving
 DSA (LeetCode)
 
 <table>
